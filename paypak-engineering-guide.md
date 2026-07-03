@@ -1,4 +1,4 @@
-# PayPak (1LINK) Integration — Engineering Guide & Design
+# PayPak (1LINK) — Engineering Guide & Design
 
 ## 1. Goal & scope
 
